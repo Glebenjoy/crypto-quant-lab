@@ -1,0 +1,25 @@
+{
+  "name": "crypto-quant-lab",
+  "version": "1.0.0",
+  "description": "Honest, cost-aware, multiple-testing-aware backtests for crypto perps (Binance) and Polymarket. No deps, no API keys.",
+  "type": "module",
+  "scripts": {
+    "backtest": "node backtest.mjs",
+    "xsection": "node xsection.mjs",
+    "polymarket": "node pm-calibration.mjs"
+  },
+  "keywords": [
+    "crypto",
+    "quant",
+    "backtest",
+    "trading",
+    "hyperliquid",
+    "binance",
+    "polymarket",
+    "funding-rate"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
